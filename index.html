@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore our solar system through planetary data, visuals and facts.">
+  <title>Solar System Explorer | Quazeem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Solar System Explorer home"><span class="brand-mark">✦</span> SOLAR SYSTEM <span>EXPLORER</span></a>
+    <nav aria-label="Main navigation"><a href="#data">Planetary Data</a><a href="#compare">Compare</a><a href="#facts">Facts</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy"><p class="eyebrow">A JOURNEY THROUGH SPACE</p><h1>Explore Our Solar System <em>Through Data</em></h1><p class="hero-intro">Discover the worlds around our Sun. Explore planetary details, compare fascinating worlds and uncover the science behind our cosmic neighbourhood.</p><div class="hero-actions"><a class="button button-primary" href="#contact">Contact Us <span>↗</span></a><a class="button button-ghost" href="#facts">Explore Data <span>↓</span></a></div></div>
+      <div class="planet-scene" aria-hidden="true"><div class="sun"></div><div class="planet planet-earth"></div><div class="planet planet-saturn"><span></span></div><div class="planet planet-mars"></div><div class="starfield">✦　·　✧　　·　✦　　✧　·　　✦</div></div>
+      <div class="hero-bottom"><span>01 / THE SOLAR SYSTEM</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+    <section class="section section-video" id="data">
+      <div class="section-heading"><p class="eyebrow">01 — PLANETARY DATA</p><h2>Our cosmic neighbourhood</h2><p>Eight planets orbit the Sun, each with its own unique environment, scale and story.</p></div>
+      <figure class="video-frame">
+        <video id="solarVideo" autoplay muted loop playsinline preload="metadata" width="1280" height="720" poster="assets/solar-poster.svg">
+          <source src="solar-system.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+        <figcaption>A visual journey through the planets of our solar system.</figcaption>
+        <p class="video-help" id="videoHelp">If the video does not start, use the play control.</p>
+        <button class="video-play" id="videoPlay" type="button" aria-label="Play or pause solar system video">▶ Play video</button>
+      </figure>
+    </section>
+    <hr>
+    <section class="section compare-section" id="compare">
+      <div class="section-heading"><p class="eyebrow">02 — VISUAL COMPARISON</p><h2>Worlds of different scales</h2><p>From small rocky planets to enormous gas giants, the planets vary dramatically in size.</p></div>
+      <figure class="compare-art"><img src="assets/planet-comparison.svg" alt="Illustration comparing the different sizes of planets in our solar system" width="1200" height="520"><figcaption>Planet sizes shown as an educational visual comparison; not to scale in distance.</figcaption></figure>
+    </section>
+    <hr>
+    <section class="section facts-section" id="facts">
+      <div class="section-heading"><p class="eyebrow">03 — PLANETARY FACTS</p><h2>The planets at a glance</h2><p>Compare each planet's position, average distance from the Sun and approximate diameter.</p></div>
+      <div class="table-wrap"><table><caption>Key facts about the eight planets in our solar system</caption><thead><tr><th scope="col">Planet</th><th scope="col">Order from Sun</th><th scope="col">Average distance from Sun (million km)</th><th scope="col">Diameter (km)</th><th scope="col">Type</th></tr></thead><tbody>
+        <tr><th scope="row">Mercury</th><td>1</td><td>57.9</td><td>4,879</td><td>Terrestrial</td></tr><tr><th scope="row">Venus</th><td>2</td><td>108.2</td><td>12,104</td><td>Terrestrial</td></tr><tr><th scope="row">Earth</th><td>3</td><td>149.6</td><td>12,742</td><td>Terrestrial</td></tr><tr><th scope="row">Mars</th><td>4</td><td>227.9</td><td>6,779</td><td>Terrestrial</td></tr><tr><th scope="row">Jupiter</th><td>5</td><td>778.6</td><td>139,820</td><td>Gas giant</td></tr><tr><th scope="row">Saturn</th><td>6</td><td>1,433.5</td><td>116,460</td><td>Gas giant</td></tr><tr><th scope="row">Uranus</th><td>7</td><td>2,872.5</td><td>50,724</td><td>Ice giant</td></tr><tr><th scope="row">Neptune</th><td>8</td><td>4,495.1</td><td>49,244</td><td>Ice giant</td></tr>
+      </tbody></table></div>
+    </section>
+    <hr>
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy"><p class="eyebrow">04 — GET IN TOUCH</p><h2>Curious about the cosmos?</h2><p>Send a message using the form and share what you'd like to learn about our solar system.</p><div class="contact-note"><span>✦</span><p>Keep exploring. There is always more to discover.</p></div></div>
+      <form class="contact-form" action="https://formsubmit.co/princequazeemagbatogun@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from Solar System Explorer">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <div class="form-row"><div class="field"><label for="firstName">First name</label><input id="firstName" name="First name" type="text" minlength="10" maxlength="20" required placeholder="Your first name"></div><div class="field"><label for="lastName">Last name</label><input id="lastName" name="Last name" type="text" minlength="10" maxlength="20" required placeholder="Your last name"></div></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="Email" type="email" required placeholder="you@example.com"></div>
+        <div class="field"><label for="phone">Phone number</label><input id="phone" name="Phone" type="tel" maxlength="11" required placeholder="11 digits maximum"></div>
+        <div class="field"><label for="location">Your location in Ijebu Ode</label><select id="location" name="Location" required><option value="">Select your area</option><option>Ijebu Ode</option><option>Igbeba</option><option>Itoro</option><option>Molipa</option><option>Porogun</option><option>Oke Awa</option><option>Imoru</option><option>Odo Egbo</option><option>Isiwo</option><option>Iwesi</option></select></div>
+        <div class="field"><label for="message">Your message</label><textarea id="message" name="Message" rows="4" maxlength="100" required placeholder="Write your message (100 characters maximum)"></textarea><small>Maximum 100 characters.</small></div>
+        <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><p>© 2026 Agbatogun Quazeem. Design by Quazeem. All rights reserved.</p><div><a href="#">Privacy Policy</a><a href="#">Terms and Conditions</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
